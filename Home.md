@@ -1,1 +1,6 @@
-Welcome to the atari-ai wiki!
+## Style Guide
+- Use four spaces for indentation, NOT TABS
+- RIGBY
+- DON'T USE TABS; spaces are more precise
+- Russ was right: Jared totally fucks
+
